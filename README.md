@@ -18,8 +18,8 @@ Deadline: 28 Dec 2026, 5 PM IST.
 
 ## Status
 - [x] Rulebook V1 (Gemini) + V2 design (Muse + Gemini)
-- [x] 66 problem cards bank
-- [ ] Online game build
+- [x] 80 problem cards bank (66 Gemini + extras)
+- [x] Online game build (80 problems, Solo/Pass&Play/Online Room, Stage View)
 - [ ] Demo video
 - [ ] Techfest presentation
 
